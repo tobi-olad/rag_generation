@@ -1,0 +1,29 @@
+The Big Bang Theory: Origins of the Universe
+
+The Big Bang theory is the prevailing cosmological model explaining the origin and evolution of the universe. According to this theory, the universe began approximately 13.8 billion years ago from an extremely hot, dense state and has been expanding ever since.
+
+Historical Background
+The idea of an expanding universe was first proposed by Georges Lemaître, a Belgian Catholic priest and physicist, in 1927. He suggested that the universe originated from a single primeval atom he called the "cosmic egg." In 1929, American astronomer Edwin Hubble provided observational evidence for this idea by demonstrating that galaxies are moving away from us, and the farther they are, the faster they recede — a relationship now known as Hubble's Law.
+
+The term "Big Bang" was ironically coined by British astronomer Fred Hoyle in 1949, who was actually a critic of the theory. He used the phrase dismissively on a BBC radio broadcast, but the name stuck.
+
+What the Big Bang Describes
+The Big Bang theory does not describe an explosion of matter into pre-existing space. Instead, it describes the rapid expansion of space itself. In the earliest moments — within the first fraction of a second — the universe was unimaginably hot and dense. As it expanded, it cooled, allowing subatomic particles to form, then simple atoms such as hydrogen and helium.
+
+Key Stages:
+1. Planck Epoch (0 to 10⁻⁴³ seconds): The four fundamental forces — gravity, electromagnetism, strong nuclear force, and weak nuclear force — are believed to have been unified.
+2. Inflation (10⁻³⁶ to 10⁻³² seconds): A period of extremely rapid exponential expansion, proposed by physicist Alan Guth in 1980. Inflation explains the large-scale uniformity of the universe.
+3. Quark Epoch: Quarks and gluons form. As temperatures drop, quarks combine to form protons and neutrons.
+4. Nucleosynthesis (3 minutes to 20 minutes): Light nuclei — primarily hydrogen, helium, and small amounts of lithium — form. This process is called Big Bang Nucleosynthesis (BBN).
+5. Recombination (380,000 years): The universe cools enough for electrons to combine with nuclei, forming neutral atoms. Photons decouple from matter, creating the Cosmic Microwave Background (CMB) radiation.
+6. Formation of Stars and Galaxies: Over hundreds of millions of years, gravity pulls matter together into the first stars and galaxies.
+
+Evidence Supporting the Big Bang
+The Big Bang theory is supported by multiple independent lines of evidence:
+- Cosmic Microwave Background (CMB): Discovered accidentally in 1965 by Arno Penzias and Robert Wilson, the CMB is thermal radiation left over from the early universe. Its uniformity and temperature (~2.7 Kelvin) match Big Bang predictions precisely.
+- Hubble Expansion: The observed recession of galaxies at rates proportional to distance is a natural consequence of an expanding universe.
+- Abundance of Light Elements: The observed ratio of hydrogen to helium in the universe matches predictions from Big Bang Nucleosynthesis.
+- Large-Scale Structure: The distribution of galaxies and galaxy clusters is consistent with structures seeded by quantum fluctuations during inflation.
+
+Open Questions
+Despite its success, the Big Bang theory leaves several questions unanswered. What preceded the Big Bang? What is dark matter, which constitutes about 27% of the universe's energy content? What is dark energy, the mysterious force driving the accelerating expansion of the universe, which makes up approximately 68% of the energy content? These remain among the most profound open questions in physics and cosmology.

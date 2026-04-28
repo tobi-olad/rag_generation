@@ -1,0 +1,17 @@
+EMBEDDING_MODEL: "sentence-transformers/all-MiniLM-L6-v2"
+ 
+# UTSA Llama endpoint - fill in your key and URL
+LLAMA_API_URL: "http://10.246.100.230/v1/chat/completions"
+LLAMA_API_KEY: "gpustack_50e00c9281422bc5_0c0696dfcb1696d7635e58a2e56d6282"
+LLAMA_MODEL_NAME: "llama-3.3-70b-instruct-awq"  # adjust to your endpoint's model name
+ 
+# Vector DB
+CHROMA_PATH: "./chroma_text"
+COLLECTION_NAME: "wiki"
+ 
+# Retrieval
+TOP_K: 4
+ 
+# Corpus
+STARTER_SIZE: 5000   # number of Wikipedia passages to load
+BATCH_SIZE: 500

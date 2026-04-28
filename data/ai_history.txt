@@ -1,0 +1,26 @@
+History of Artificial Intelligence
+
+Artificial intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think and learn. The history of AI spans several decades and is marked by periods of rapid progress followed by setbacks known as "AI winters."
+
+Early Foundations (1940s–1950s)
+The conceptual groundwork for AI was laid in the 1940s. Alan Turing, a British mathematician and computer scientist, proposed the idea of a "universal machine" that could simulate any computational process. In 1950, Turing published his landmark paper "Computing Machinery and Intelligence," in which he introduced the Turing Test as a criterion for machine intelligence. The test asks whether a machine can exhibit intelligent behavior indistinguishable from a human's.
+
+In 1956, John McCarthy coined the term "artificial intelligence" at the Dartmouth Conference, which is widely considered the founding event of AI as a field. Attendees including Marvin Minsky, Claude Shannon, and Nathaniel Rochester shared the belief that every aspect of learning and intelligence could be simulated by a machine.
+
+Symbolic AI and Early Optimism (1960s–1970s)
+Early AI research focused on symbolic reasoning and rule-based systems. Programs like the General Problem Solver and ELIZA (an early natural language processing program) demonstrated that computers could simulate aspects of human reasoning. Governments and corporations invested heavily, and researchers were optimistic that general artificial intelligence was decades away.
+
+However, progress stalled. Computers lacked the processing power for complex tasks, and the "combinatorial explosion" made many AI problems computationally intractable. This led to the first AI winter in the mid-1970s, a period of reduced funding and interest.
+
+Expert Systems and the Second Wave (1980s)
+The 1980s saw a resurgence with expert systems — programs that encoded human expertise in specific domains using if-then rules. Systems like MYCIN (for medical diagnosis) and XCON (for computer configuration) were deployed commercially. Japan's Fifth Generation Computer Project further fueled global interest and competition. However, expert systems were brittle and costly to maintain, leading to another AI winter in the late 1980s.
+
+Machine Learning and Statistical Methods (1990s–2000s)
+The 1990s shifted focus from hand-coded rules to learning from data. Statistical methods and machine learning algorithms, including support vector machines and decision trees, became prominent. IBM's Deep Blue defeated chess champion Garry Kasparov in 1997, demonstrating AI's potential in strategic domains. The rise of the internet provided vast datasets, fueling further progress.
+
+Deep Learning Revolution (2010s–Present)
+The modern AI era began in earnest around 2012, when deep learning — neural networks with many layers — achieved breakthroughs in image recognition. Geoffrey Hinton, Yann LeCun, and Yoshua Bengio (later awarded the Turing Award in 2018) pioneered deep learning techniques. AlexNet's victory in the ImageNet competition demonstrated that deep neural networks could outperform traditional methods significantly.
+
+Large language models (LLMs) such as GPT-3, GPT-4, and Google's PaLM followed, capable of generating human-like text, translating languages, and solving complex reasoning tasks. In 2022, OpenAI's ChatGPT reached 100 million users in two months, marking the mainstream adoption of generative AI.
+
+Today, AI is embedded in search engines, medical diagnostics, autonomous vehicles, financial systems, and creative tools. Ethical questions around bias, transparency, and safety are central concerns as the field advances rapidly.
